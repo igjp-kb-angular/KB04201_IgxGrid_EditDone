@@ -1,0 +1,16 @@
+<div style="max-width: 960px; padding: 24px; margin: auto; display: flex; flex-direction: column; gap: 24px">
+  <igx-grid
+    [data]="localData()"
+    [rowEditable]="true"
+    primaryKey="EmployeeID"
+    [autoGenerate]="false"
+    (cellEditDone)="cellEditDone()"
+    (rowEditDone)="rowEditDone()"
+    width="960px"
+    height="550px"
+  >
+    <igx-column field="EmployeeID" header="EmployeeID" [editable]="false"></igx-column>
+    <igx-column field="FirstName" header="FirstName" [editable]="true"></igx-column>
+    <igx-column field="LastName" header="LastName" [editable]="true"></igx-column>
+  </igx-grid>
+</div>

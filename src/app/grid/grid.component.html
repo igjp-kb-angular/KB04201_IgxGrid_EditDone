@@ -1,9 +1,0 @@
-<igx-grid #grid1 [data]="localData" [rowEditable]="true" [primaryKey]="'EmployeeID'"
-    (cellEditDone)="cellEditDone($event)"
-    (rowEditDone)="rowEditDone($event)"
-    (onColumnInit)="onColumnInit($event)"
-    width="960px" height="550px" >
-        <igx-column field="EmployeeID" header="EmployeeID" editable="false" ></igx-column>
-        <igx-column field="FirstName" header="FirstName" editable="true" ></igx-column>
-        <igx-column field="LastName" header="LastName" editable="true" ></igx-column>
-</igx-grid>
